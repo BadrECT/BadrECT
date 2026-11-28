@@ -1,6 +1,6 @@
 # 💫 Badr Kaanoune
 
-### 🛡️ Étudiant en Cybersécurité & GRC | 👨‍💻 Développeur Full-Stack
+### 🛡️ Étudiant en Cybersécurité  | 👨‍💻 Développeur Full-Stack
 
 Étudiant en 3ème année **Informatique et Réseaux (3IIR)** à l'EMSI Casablanca, en transition du développement full-stack vers la **cybersécurité et la Gouvernance, Risque & Conformité (GRC)**. Stage en cybersécurité confirmé à **BCP (Banque Centrale Populaire)** — entité Support Télécom & Sécurité SI — pour l'été 2026.
 
