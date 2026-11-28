@@ -10,7 +10,7 @@ Je construis mes compétences à la croisée de deux mondes : un socle solide en
 
 ## 🚀 Compétences Techniques
 
-**🛡️ Cybersécurité **
+🛡️ Cybersécurité 
 - Audit de sécurité : scan de ports réseau, analyse de robustesse de mots de passe, détection de fuites (k-anonymity / Have I Been Pwned)
 - Sécurité applicative : authentification par rôles (RBAC), JWT, hachage (Bcrypt), chiffrement de données sensibles (Fernet)
 - Fondamentaux GRC : en cours de préparation — Google Cybersecurity Certificate (Coursera), feuille de route Security+ → ISO 27001 → CISA
