@@ -1,4 +1,4 @@
-# 💫 Badr Kaanoune
+#  Badr Kaanoune
 
 ### 🛡️ Étudiant en Cybersécurité  | 👨‍💻 Développeur Full-Stack
 
